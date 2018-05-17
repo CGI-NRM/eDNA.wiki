@@ -1,0 +1,1 @@
+There are two main types of analysis of eDNA that we perform on regular basis. Analysis of single/few species using qPCR the analysis is not that complicated as we in essence just plot concentration or threshold values from the qPCR machine. For the multispecies sequencing data sets the analysis is more convoluted and most code in this repo is from this type of analysis.
